@@ -299,6 +299,96 @@ p {
   object-position: top center;
 }
 
+.showcase-hero-about-flow {
+  position: relative;
+}
+
+.showcase-scroll-backdrop {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  margin: 0;
+  overflow: hidden;
+  z-index: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #eceae5 100%);
+}
+
+.showcase-scroll-video-extractor,
+.showcase-scroll-canvas-layer,
+.showcase-scroll-bookend-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.showcase-scroll-video-extractor {
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.showcase-scroll-canvas-layer {
+  z-index: 1;
+  opacity: 0;
+}
+
+.showcase-scroll-canvas-layer.is-visible {
+  opacity: 1;
+}
+
+.showcase-scroll-bookend-image {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.showcase-scroll-bookend-image.is-hero-bookend {
+  object-position: top center;
+  opacity: 1;
+}
+
+.showcase-scroll-bookend-image.is-about-bookend {
+  object-position: center;
+  opacity: 0;
+}
+
+.showcase-scroll-track {
+  position: relative;
+  z-index: 2;
+  margin-top: -100vh;
+  margin-top: -100svh;
+}
+
+.showcase-scroll-home-anchor {
+  height: 100vh;
+  height: 100svh;
+  padding: 0;
+  pointer-events: none;
+}
+
+.showcase-scroll-scrub-spacer {
+  height: 90vh;
+  pointer-events: none;
+}
+
+.showcase-hero-about-flow .showcase-about-panel {
+  background: transparent;
+}
+
+.showcase-hero-about-flow .showcase-about-panel .showcase-section-image {
+  opacity: 0;
+}
+
+.showcase-hero-about-flow .showcase-about-panel::after {
+  display: none;
+}
+
 .showcase-hero-video-block {
   width: 100vw;
   min-height: 100vh;
@@ -1995,6 +2085,51 @@ p {
   object-position: center top;
 }
 
+.service-masonry-video-layer,
+.service-masonry-poster-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.service-masonry-video-layer {
+  z-index: 1;
+}
+
+.service-masonry-poster-layer {
+  z-index: 2;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.service-masonry-poster-layer.is-video-playing {
+  opacity: 0;
+}
+
+.service-masonry-play-badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 3;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(17, 17, 17, 0.56);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.service-masonry-play-badge.is-video-playing {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
 .service-masonry-card figcaption {
   font-size: 0.86rem;
   font-weight: 700;
@@ -2888,6 +3023,22 @@ p {
 
   .showcase-main-product-image {
     border-radius: inherit;
+  }
+
+  .showcase-scroll-backdrop {
+    border-radius: 0 0 22px 22px;
+  }
+
+  .showcase-scroll-scrub-spacer {
+    height: 65svh;
+  }
+
+  .showcase-hero-about-flow .showcase-about-panel {
+    background: #efede8;
+  }
+
+  .showcase-hero-about-flow .showcase-about-panel .showcase-section-image {
+    opacity: 1;
   }
 
   .showcase-hero-video-block {

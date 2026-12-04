@@ -21,6 +21,7 @@ import imageC from '../../assets/showcase/Phone (3a) Lite _ Nothing _ IN_files/4
 import imageD from '../../assets/showcase/Phone (3a) Lite _ Nothing _ IN_files/8e20678bead91663aee2ecf82f75a59df41fdd9a-4096x2305.jpg';
 import imageE from '../../assets/showcase/Phone (3a) Lite _ Nothing _ IN_files/e51eafa8c68c0f72fe5e29262ab3831ff5af9f07-4096x2305.jpg';
 import imageF from '../../assets/showcase/Phone (3a) Lite _ Nothing _ IN_files/f9295f017f6a6ba6c920627d2a8887729601b6f8-4096x2305.jpg';
+import heroAboutTransitionVideo from '../../assets/expriment 2.mp4';
 import scopeVideo from '../../assets/scope.mp4';
 import scopeVideoMobile from '../../assets/Scopemob.mp4';
 
@@ -45,6 +46,7 @@ export const showcaseCardReveal = {
 
 export const showcaseAssets = {
   firstImage,
+  heroAboutTransitionVideo,
   demoVideo,
   demoVideoMobile,
   productImage,

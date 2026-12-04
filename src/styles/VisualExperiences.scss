@@ -30,6 +30,12 @@
     &.is-portrait-hero {
       aspect-ratio: 9 / 16 !important;
     }
+    &.is-cinematic-spot {
+      aspect-ratio: 27 / 40 !important;
+    }
+    &.is-insta-creative {
+      aspect-ratio: 79 / 100 !important;
+    }
     &.is-landscape-wide {
       aspect-ratio: 16 / 9 !important;
     }

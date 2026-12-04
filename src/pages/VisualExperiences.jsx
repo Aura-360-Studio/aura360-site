@@ -16,20 +16,27 @@ import visualExperiencesHero from '../assets/Aura 360 Studio BG.webp'; // Simple
 import galleryImg1 from '../assets/Visual Experiences/gallery/VE-gallery1.png';
 import galleryImg2 from '../assets/Visual Experiences/gallery/VE-gallery2.png';
 import galleryImg3 from '../assets/Visual Experiences/gallery/VE-gallery3.png';
+import villaTwilightVideo from '../assets/Visual Experiences/videos/Villa Twilight Exterior.mp4';
 import galleryImg4 from '../assets/Visual Experiences/gallery/VE-gallery4.png';
 
 import ppModel from '../assets/Product Photography/gallery/Model.webp';
+import fashionShowcaseVideo from '../assets/Visual Experiences/videos/Fashion Showcase.mp4';
 import ppEnergy from '../assets/Product Photography/gallery/energy drink.webp';
 import ppCreative from '../assets/Product Photography/gallery/creative.webp';
 import ppBag from '../assets/Product Photography/gallery/my bag.webp';
 import ppVodka from '../assets/Product Photography/gallery/Aurora vodka.webp';
 import ppToy from '../assets/Product Photography/gallery/toy 1.webp';
+import ppLifeStyle from '../assets/Product Photography/gallery/life style.webp';
+import lifestyleStoryVideo from '../assets/Visual Experiences/videos/Lifestyle Story.mp4';
 
 import aiMango from '../assets/Ads Now Powered with AI/gallery ai/chill mango.webp';
 import aiPizza from '../assets/Ads Now Powered with AI/gallery ai/pizza.webp';
 import aiWatch from '../assets/Ads Now Powered with AI/gallery ai/watch.webp';
 import aiSunny from '../assets/Ads Now Powered with AI/gallery ai/sunny side up.webp';
 import aiMovie from '../assets/Ads Now Powered with AI/gallery ai/HADET Movie poster.webp';
+import cinematicSpotVideo from '../assets/Visual Experiences/videos/Cinematic Spot.mp4';
+import aiInsta from '../assets/Ads Now Powered with AI/gallery ai/insta.webp';
+import instaCreativeVideo from '../assets/Visual Experiences/videos/Insta Creative.mp4';
 import aiYoga from '../assets/Ads Now Powered with AI/gallery ai/yoga.webp';
 
 import vpHeroImage from '../assets/Visual Experiences/VP hero.webp';
@@ -71,11 +78,11 @@ const processSteps = [
 const galleryImages = [
   { src: galleryImg1, alt: 'Luxury villa interior walkthrough render', caption: 'Residential Walkthrough', ratioClass: 'is-portrait-hero' },
   { src: galleryImg2, alt: 'Premium commercial hotel lobby render', caption: 'Commercial Lobby', ratioClass: 'is-landscape-wide' },
-  { src: galleryImg3, alt: 'Modern glass villa exterior render at twilight', caption: 'Villa Twilight Exterior', ratioClass: 'is-portrait-hero' },
+  { src: villaTwilightVideo, poster: galleryImg3, type: 'video', alt: 'Modern glass villa exterior twilight walkthrough video', caption: 'Villa Twilight Exterior', ratioClass: 'is-portrait-hero' },
   { src: galleryImg4, alt: 'Futuristic exhibition hall render', caption: 'Museum Exhibition', ratioClass: 'is-landscape-wide' },
   
   { src: ppEnergy, alt: 'Landscape energy drink commercial placeholder', caption: 'Product Commercial', ratioClass: 'is-landscape-wide' },
-  { src: ppModel, alt: 'Vertical fashion product video placeholder', caption: 'Fashion Showcase', ratioClass: 'is-portrait-hero' },
+  { src: fashionShowcaseVideo, poster: ppModel, type: 'video', alt: 'Fashion Showcase video showcase', caption: 'Fashion Showcase', ratioClass: 'is-portrait-hero' },
   { src: ppBag, alt: 'Landscape bag showcase placeholder', caption: 'Product Featurette', ratioClass: 'is-landscape-wide' },
   { src: ppCreative, alt: 'Creative vertical product ad placeholder', caption: 'Creative Concept', ratioClass: 'is-portrait-hero' },
   
@@ -87,7 +94,17 @@ const galleryImages = [
   { src: ppToy, alt: 'Landscape toy commercial rendering placeholder', caption: 'Product Detailer', ratioClass: 'is-landscape-wide' },
   { src: ppVodka, alt: 'Vertical vodka bottle render walkthrough placeholder', caption: 'Bottle Walkthrough', ratioClass: 'is-portrait-hero' },
   { src: aiYoga, alt: 'Landscape resort lounge walkthrough placeholder', caption: 'Resort Walkthrough', ratioClass: 'is-landscape-wide' },
-  { src: aiMovie, alt: 'Vertical cinema cinematic poster promo placeholder', caption: 'Cinematic Spot', ratioClass: 'is-portrait-hero' },
+  { src: cinematicSpotVideo, poster: aiMovie, type: 'video', alt: 'Cinematic Spot video showcase', caption: 'Cinematic Spot', ratioClass: 'is-cinematic-spot' },
+  { src: instaCreativeVideo, poster: aiInsta, type: 'video', alt: 'Insta Creative video showcase', caption: 'Insta Creative', ratioClass: 'is-insta-creative' },
+  {
+    src: lifestyleStoryVideo,
+    poster: ppLifeStyle,
+    type: 'video',
+    alt: 'Lifestyle Story video showcase',
+    caption: 'Lifestyle Story',
+    ratioClass: 'is-portrait-hero',
+    imageClass: 'is-lifestyle-frame',
+  },
 ];
 
 function SeamlessLoopVideo({ src, poster, className }) {
